@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FarmBot Dashboard</title>
+<link rel="stylesheet" href="style.css">
+
+<!-- Chart.js v3 -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js@3.9.1/dist/chart.min.js"></script>
+
+<!-- PWA Manifest -->
+<link rel="manifest" href="manifest.json">
+</head>
+<body>
+<header>
+  <h1>FarmBot Dashboard</h1>
+  <p>Real-time soil data for smarter farming</p>
+</header>
+
+<main>
+  <section class="metrics">
+    <div class="card">
+      <h2>Soil Moisture</h2>
+      <p><span id="moisture">0</span>%</p>
+    </div>
+    <div class="card">
+      <h2>Soil pH</h2>
+      <p><span id="ph">0</span></p>
+    </div>
+  </section>
+
+  <section class="charts">
+    <h2>Live Sensor Graphs</h2>
+    <canvas id="moistureChart"></canvas>
+    <canvas id="phChart"></canvas>
+  </section>
+
+  <section class="instructions">
+    <h2>Tips for Farmers</h2>
+    <ul>
+      <li>Maintain soil moisture between 40-60% for most crops.</li>
+      <li>Optimal pH varies by plant type. Most crops prefer 6–7.</li>
+    </ul>
+  </section>
+
+  <section class="recommendations">
+    <h2>Recommendations</h2>
+    <ul id="recommendationList"></ul>
+  </section>
+</main>
+
+<footer>
+  <p>&copy; 2025 FarmBot</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

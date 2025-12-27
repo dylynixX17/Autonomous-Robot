@@ -1,0 +1,107 @@
+/* Reset */
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+header {
+  background-color: #2e7d32;
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+}
+
+header h1 { font-size: 2.5rem; margin-bottom: 10px; }
+header p { font-size: 1.1rem; }
+
+main {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+/* Metrics cards */
+.metrics {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  margin-bottom: 40px;
+}
+
+.card {
+  background-color: white;
+  width: 250px;
+  margin: 15px;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.card:hover { transform: translateY(-5px); }
+.card h2 { font-size: 1.4rem; margin-bottom: 15px; color: #2e7d32; }
+.card p { font-size: 2rem; font-weight: bold; }
+
+/* Charts */
+.charts {
+  background-color: #fff;
+  border-radius: 15px;
+  padding: 25px;
+  margin-bottom: 40px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.charts h2 { margin-bottom: 20px; color: #2e7d32; text-align: center; }
+
+canvas {
+  margin-bottom: 25px;
+  width: 100% !important;
+  max-width: 600px;
+}
+
+/* Instructions */
+.instructions {
+  background-color: #fff;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  margin-bottom: 40px;
+}
+
+.instructions h2 { margin-bottom: 15px; color: #2e7d32; }
+.instructions ul { list-style-type: disc; padding-left: 20px; }
+
+/* Recommendations */
+.recommendations {
+  background-color: #fff;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  margin-bottom: 40px;
+}
+
+.recommendations h2 { margin-bottom: 15px; color: #2e7d32; }
+.recommendations ul { list-style-type: disc; padding-left: 20px; font-size: 1rem; }
+
+.recommendation-optimal { color: #2e7d32; font-weight: bold; }
+.recommendation-caution { color: #ff9800; font-weight: bold; }
+.recommendation-critical { color: #f44336; font-weight: bold; }
+
+footer {
+  text-align: center;
+  background-color: #1b5e20;
+  color: white;
+  padding: 15px;
+  margin-top: 40px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .metrics { flex-direction: column; align-items: center; }
+  .card { width: 80%; }
+  canvas { max-width: 100%; }
+}
